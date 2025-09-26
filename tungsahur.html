@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Botones ON/OFF y imagenes aura</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;   /* Centrar horizontal */
+      justify-content: center; /* Centrar vertical */
+      min-height: 100vh;      /* Ocupar toda la altura */
+      margin: 0;
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+    }
+
+    .botones {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      border-radius: 9px;
+    }
+    .off {
+      background-color: red;
+    }
+    .on {
+      background-color: green;
+    }
+
+    .imagenes {
+      display: flex;
+      gap: 30px; /* separación entre imágenes */
+      justify-content: center;
+    }
+
+    .imagenes img {
+      display: none;
+      width: 150px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="botones">
+    <button class="btn off" onclick="toggleImage(1, this)">Off</button>
+    <button class="btn off" onclick="toggleImage(2, this)">Off</button>
+    <button class="btn off" onclick="toggleImage(3, this)">Off</button>
+  </div>
+
+  <div class="imagenes">
+    <img id="img1" src="img/kimonotocat.png" alt="Imagen 1">
+    <img id="img2" src="img/privateinvestocat.png" alt="Imagen 2">
+    <img id="img3" src="img/surftocat.png" alt="Imagen 3">
+  </div>
+
+  <!-- Scripts -->
+  <script src="this.js"></script>
+  <script src="onclic.js"></script>
+</body>
+</html>
